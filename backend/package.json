@@ -1,0 +1,15 @@
+{
+  "name": "app3-catalog-api",
+  "version": "1.0.0",
+  "description": "Simple product catalog API with MongoDB",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1"
+  }
+}
